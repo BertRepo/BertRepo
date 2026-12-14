@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="250" viewBox="0 0 1080 250" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I'm Bert.</title>
+  <desc id="desc">Two Git branches trace the letter B before merging back into the main branch.</desc>
+  <rect width="1080" height="250" rx="18" fill="#173651"/>
+  <g font-family="Segoe UI,Helvetica,Arial,sans-serif" fill="#f2f8fc">
+    <text x="52" y="119" font-size="82" font-weight="700" letter-spacing="-3">Hi, I'm Bert.</text>
+    <text x="56" y="182" font-size="31" fill="#bbe5e6">Developer tools, AI workflows &amp; MoonBit</text>
+  </g>
+  <g fill="none" stroke-width="8" stroke-linecap="round">
+    <path stroke="#5686a6" d="M680 0v67q0 58 58 58h342M962 0v55q0 70 70 70M705 250v-16q0-28 28-28h82"/>
+    <path stroke="#8ce0d0" d="M815 0v250M815 44h66a40.5 40.5 0 0 1 0 81h-66"/>
+    <path stroke="#ffbd87" d="M815 125h91a40.5 40.5 0 0 1 0 81h-91"/>
+  </g>
+  <g stroke="#173651" stroke-width="5" fill="#f2f8fc">
+    <circle cx="815" cy="44" r="13"/><circle cx="815" cy="125" r="13"/><circle cx="815" cy="206" r="13"/>
+    <circle cx="921.5" cy="84.5" r="11" fill="#8ce0d0"/><circle cx="946.5" cy="165.5" r="11" fill="#ffbd87"/>
+    <circle cx="680" cy="42" r="9" fill="#5686a6"/><circle cx="1016" cy="125" r="9" fill="#5686a6"/>
+  </g>
+</svg>

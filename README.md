@@ -1,27 +1,29 @@
-![Hi, I'm Bert. Tools that make development flow.](https://raw.githubusercontent.com/BertRepo/BertRepo/main/assets/banner.svg)
+![Hi, I'm Bert. Developer tools, AI workflows and MoonBit.](https://raw.githubusercontent.com/BertRepo/BertRepo/main/assets/branches.svg)
 
-[Blog / 技术博客](https://bertrepo.github.io/blog/) · [Projects / 项目](https://github.com/BertRepo?tab=repositories)
+[技术博客 / Blog](https://bertrepo.github.io/blog/)　 [全部项目 / Repositories](https://github.com/BertRepo?tab=repositories)
 
-I build developer tools and reusable workflows for everyday engineering. My projects span Git utilities, AI-assisted frontend development, and synchronization systems built with MoonBit.
+你好，我是 Bert，生活在杭州。我喜欢把日常开发中反复遇到的问题做成工具，比如切回一个搁置了两周的 Git 分支时，怎么想起上次做到了哪一步？
 
-你好，我是 Bert，生活在杭州。关注开发工具、AI 辅助工程与 MoonBit 生态，喜欢把日常开发中的具体问题做成可复用的工具。
+I build tools for everyday development, from keeping notes on Git branches to turning design mockups into code. I also work on calendar sync in MoonBit.
 
-### Selected work / 代表项目
+### 代表项目 / Selected work
 
-| Project | What it does |
-| :--- | :--- |
-| **[Git Branch Notes](https://github.com/BertRepo/git-branch-notes)** | A CLI for adding persistent notes to Git branches and sharing them through your repository. 为 Git 分支保留上下文，让切换任务和团队协作更清晰。 |
-| **[BertRepo Skills](https://github.com/BertRepo/bertrepo-skills)** | Framework-neutral frontend workflows and prototype-to-code guidance for coding agents. 将前端工程经验整理成按场景加载的 AI 技能。 |
-| **[DavSync](https://github.com/BertRepo/davsync)** | A recoverable CalDAV sync core in MoonBit, with a Node.js host for HTTP and local snapshots. 探索增量同步、状态恢复与协议边界。 |
-| **[DSH Glass Backdrop](https://github.com/BertRepo/dsh-glass-backdrop)** | A visual plugin for DeepSeek Harness with original whale artwork, rain-on-glass effects, and local images. 为开发环境制作可调整的视觉体验。 |
+**[Git Branch Notes](https://github.com/BertRepo/git-branch-notes)**　给 Git 分支写备注，切回任务时找回上下文，也能和队友共享。<br>
+Add notes to Git branches from the command line and sync them through your repository.
 
-### Exploring / 持续探索
+**[BertRepo Skills](https://github.com/BertRepo/bertrepo-skills)**　把前端工程经验整理成 AI 技能，按场景加载，从原型开始写代码。<br>
+Give coding agents frontend guidance for working from Figma, Modao and other prototypes.
 
-- **MoonBit & WebAssembly** — [pivot_wasm](https://github.com/BertRepo/pivot_wasm): experiments with pivot-table aggregation in WebAssembly.
-- **Editor experience** — [zed-bilingual-l10n](https://github.com/BertRepo/zed-bilingual-l10n): Chinese-first bilingual localization for Zed.
+**[DavSync](https://github.com/BertRepo/davsync)**　增量同步 CalDAV 日历，中断后可以从上次成功保存的快照恢复。<br>
+MoonBit handles sync logic. Node.js handles HTTP and local snapshots.
 
-### Around the work / 交流
+**[DSH Glass Backdrop](https://github.com/BertRepo/dsh-glass-backdrop)**　给 DeepSeek Harness 加上原创鲸鱼插画和玻璃雨滴效果，也能换成本地图片。<br>
+Customize the backdrop in DeepSeek Harness with whale artwork, rain on glass or your own images.
 
-I write about what I learn on my [blog](https://bertrepo.github.io/blog/). For questions, feedback, or collaboration around a project, open an issue in its repository.
+### 持续探索 / Experiments
 
-欢迎通过[技术博客](https://bertrepo.github.io/blog/)交流，也欢迎在相关项目的 Issues 中提出具体问题和改进建议。
+- [pivot_wasm](https://github.com/BertRepo/pivot_wasm)　用 MoonBit 和 WebAssembly 做透视表汇总 / Pivot-table aggregation
+- [zed-bilingual-l10n](https://github.com/BertRepo/zed-bilingual-l10n)　让 Zed 同时显示中文和英文 / Chinese-first bilingual UI for Zed
+
+欢迎通过[技术博客](https://bertrepo.github.io/blog/)交流，或在项目的 Issues 里讨论问题和改进建议。<br>
+For feedback or collaboration, open an issue in the relevant repository.
