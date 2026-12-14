@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Bert — tools that make development flow</title>
+  <desc id="desc">A slate-blue banner with a connected system diagram, representing developer tools, AI workflows and MoonBit experiments.</desc>
+  <rect width="1200" height="340" rx="16" fill="#233D55"/>
+  <path d="M740 0v340M800 0v340M860 0v340M920 0v340M980 0v340M1040 0v340M1100 0v340M1160 0v340M720 50h480M720 110h480M720 170h480M720 230h480M720 290h480" stroke="#31506B" stroke-width="1"/>
+  <rect x="52" y="48" width="36" height="5" rx="2" fill="#8CD5CA"/>
+  <text x="52" y="132" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="66" font-weight="700" fill="#F4F7FA">Hi, I'm Bert.</text>
+  <text x="55" y="189" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="29" fill="#F4F7FA">Tools that make development flow.</text>
+  <text x="55" y="268" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#BED0DF">Developer tools / AI workflows / MoonBit</text>
+  <g fill="none" stroke="#8CD5CA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M788 98h65q20 0 20 20v44q0 20 20 20h42"/>
+    <path d="M788 259h65q20 0 20-20v-37q0-20 20-20h42"/>
+    <path d="M981 182h40q20 0 20-20V98h54"/>
+    <path d="M981 182h40q20 0 20 20v57h54"/>
+  </g>
+  <g fill="#233D55" stroke="#8CD5CA" stroke-width="3">
+    <rect x="748" y="76" width="48" height="44" rx="8"/>
+    <rect x="748" y="237" width="48" height="44" rx="8"/>
+    <rect x="1094" y="76" width="48" height="44" rx="8"/>
+    <rect x="1094" y="237" width="48" height="44" rx="8"/>
+    <rect x="933" y="158" width="48" height="48" rx="12" fill="#8CD5CA"/>
+  </g>
+  <g stroke="#F4F7FA" stroke-width="2.5" stroke-linecap="round" fill="none">
+    <path d="m766 90-8 8 8 8m12-16 8 8-8 8M761 251h22m-22 8h15m-15 8h19M1120 90l8 8-8 8m-11-16-8 8 8 8M1107 253l7 7 14-15"/>
+  </g>
+  <path d="m947 182 7 7 13-15" fill="none" stroke="#233D55" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
