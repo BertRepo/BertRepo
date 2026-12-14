@@ -1,4 +1,4 @@
-![Hi, I'm Bert. Tools that make development flow.](./assets/banner.svg)
+![Hi, I'm Bert. Tools that make development flow.](https://raw.githubusercontent.com/BertRepo/BertRepo/main/assets/banner.svg)
 
 [Blog / 技术博客](https://bertrepo.github.io/blog/) · [Projects / 项目](https://github.com/BertRepo?tab=repositories)
 
