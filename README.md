@@ -1,6 +1,6 @@
 ![Hi, I'm Bert. Developer tools, AI workflows and MoonBit.](https://raw.githubusercontent.com/BertRepo/BertRepo/main/assets/branches.svg)
 
-我是 Bert，在杭州。这里放一些自己写的工具，也有 MoonBit 和 WebAssembly 相关的尝试。
+我是 Bert，在杭州。这里放一些平时写的小工具和学习时留下的代码。
 
 开发笔记放在[博客](https://bertrepo.github.io/blog/)，代码在下面。
 
